@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="0" x2="452" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE6EC"/>
+      <stop offset="0.45" stop-color="#F6B6D0"/>
+      <stop offset="0.8" stop-color="#C7A0EB"/>
+      <stop offset="1" stop-color="#9B7FD8"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.16" cy="0.08" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pinFill" x1="256" y1="80" x2="256" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFEAF2"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-30%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#8A4E9C" flood-opacity="0.28"/>
+    </filter>
+    <mask id="hole">
+      <rect width="512" height="512" fill="#fff"/>
+      <circle cx="256" cy="216" r="45" fill="#000"/>
+    </mask>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#light)"/>
+
+  <g filter="url(#soft)">
+    <path d="M256 424c0 0-100-112-100-208a100 100 0 1 1 200 0c0 96-100 208-100 208z" fill="url(#pinFill)" mask="url(#hole)"/>
+  </g>
+  <!-- 镂空处淡淡的外圈高光，增加精致感 -->
+  <circle cx="256" cy="216" r="45" fill="none" stroke="#FFFFFF" stroke-width="5" opacity="0.55"/>
+</svg>

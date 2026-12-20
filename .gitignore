@@ -1,0 +1,16 @@
+# 依赖
+node_modules/
+
+# WorkBuddy 内部数据（应用标记、会话记忆、配置）
+.workbuddy/
+.wbapp_*
+.wb_*
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# 日志
+*.log
